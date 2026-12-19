@@ -21,7 +21,7 @@ cases may otherwise retain the legacy runtime even on a current version.
 Add the public DropHaul marketplace, then install its plugin:
 
 ```sh
-claude plugin marketplace add promotion-devotion/drophaul-mcp
+claude plugin marketplace add drophaul/drophaul-mcp
 claude plugin install drophaul@drophaul
 ```
 

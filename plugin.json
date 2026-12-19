@@ -9,7 +9,7 @@
 		"url": "https://www.drophaul.app"
 	},
 	"homepage": "https://www.drophaul.app/mcp",
-	"repository": "https://github.com/promotion-devotion/drophaul-mcp",
+	"repository": "https://github.com/drophaul/drophaul-mcp",
 	"license": "Apache-2.0",
 	"keywords": ["dispatch", "fleet", "invoicing", "mcp", "portable-sanitation"]
 }

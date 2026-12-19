@@ -1,8 +1,8 @@
 import { Schema } from 'effect'
 
 export const ENDPOINT = 'https://api.drophaul.app/mcp'
-export const REGISTRY_NAME = 'io.github.promotion-devotion/drophaul'
-export const REPOSITORY_URL = 'https://github.com/promotion-devotion/drophaul-mcp'
+export const REGISTRY_NAME = 'io.github.drophaul/drophaul'
+export const REPOSITORY_URL = 'https://github.com/drophaul/drophaul-mcp'
 export const AGENT_PLUGIN_SCHEMA = 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json'
 export const AGENT_MCP_SCHEMA = 'https://agent-plugins.org/schemas/1.0.0/mcp.schema.json'
 

@@ -11,7 +11,7 @@
 			"source": "./",
 			"description": "Claude Code workflows for the DropHaul MCP integration hub.",
 			"homepage": "https://www.drophaul.app/mcp",
-			"repository": "https://github.com/promotion-devotion/drophaul-mcp",
+			"repository": "https://github.com/drophaul/drophaul-mcp",
 			"category": "productivity",
 			"tags": ["dispatch", "fleet", "invoicing", "mcp"]
 		}

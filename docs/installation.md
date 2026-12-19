@@ -48,7 +48,7 @@ the 2025 handshake.
 Add the published DropHaul marketplace, then install its plugin:
 
 ```bash
-claude plugin marketplace add promotion-devotion/drophaul-mcp
+claude plugin marketplace add drophaul/drophaul-mcp
 claude plugin install drophaul@drophaul
 ```
 
@@ -142,7 +142,7 @@ The published repository is a Codex marketplace:
 ```bash
 codex features enable mcp_2026_07_28
 codex features list
-codex plugin marketplace add promotion-devotion/drophaul-mcp
+codex plugin marketplace add drophaul/drophaul-mcp
 codex plugin add drophaul@drophaul
 codex plugin list
 ```

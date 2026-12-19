@@ -27,7 +27,7 @@ codex features list
 Add its repository as a marketplace, install DropHaul, and inspect the result:
 
 ```sh
-codex plugin marketplace add promotion-devotion/drophaul-mcp
+codex plugin marketplace add drophaul/drophaul-mcp
 codex plugin add drophaul@drophaul
 codex plugin list
 ```
